@@ -1,0 +1,125 @@
+{
+  "theme": "light",
+  "archetype": "Archetype 1 (Organic & Earthy)",
+  "emotional_tone": "Warm, professional, approachable, and highly structured (Premium Hospitality meets Tech).",
+  "colors": {
+    "background": {
+      "app": "#F9F9F6",
+      "surface": "#FFFFFF",
+      "surface_alt": "#F2F1E8",
+      "chat_panel": "#FFFFFF"
+    },
+    "text": {
+      "primary": "#1B3B36",
+      "secondary": "#5C6863",
+      "muted": "#8A948F",
+      "inverse": "#F9F9F6"
+    },
+    "brand": {
+      "primary": "#1B3B36",
+      "primary_hover": "#122824",
+      "accent": "#C2785B",
+      "accent_hover": "#A9654C"
+    },
+    "border": {
+      "default": "#E2E0D8",
+      "focus": "#1B3B36"
+    },
+    "status": {
+      "success": "#3B6E52",
+      "success_bg": "#E8F3ED",
+      "warning": "#B88E35",
+      "warning_bg": "#FDF7E6",
+      "error": "#9E3C3C",
+      "error_bg": "#FAEDED",
+      "hold": "#5C6863",
+      "hold_bg": "#E2E0D8"
+    }
+  },
+  "typography": {
+    "fonts": {
+      "heading": "'Outfit', sans-serif",
+      "body": "'Manrope', sans-serif",
+      "mono": "'JetBrains Mono', monospace",
+      "install_command": "Use Google Fonts for Outfit, Manrope, and JetBrains Mono."
+    },
+    "hierarchy": {
+      "h1": "text-4xl sm:text-5xl font-light tracking-tight text-[#1B3B36]",
+      "h2": "text-2xl sm:text-3xl font-medium tracking-tight text-[#1B3B36]",
+      "h3": "text-xl sm:text-2xl font-medium tracking-tight text-[#1B3B36]",
+      "h4": "text-lg font-semibold tracking-tight text-[#1B3B36]",
+      "body": "text-base font-normal leading-relaxed text-[#5C6863]",
+      "small": "text-sm font-normal text-[#8A948F]",
+      "overline": "text-xs font-bold uppercase tracking-[0.2em] text-[#8A948F] font-mono",
+      "data_value": "text-3xl font-medium font-mono tracking-tight text-[#1B3B36]"
+    }
+  },
+  "layout_and_spacing": {
+    "philosophy": "Generous Spacing Philosophy. Use 2-3x more spacing than typical SaaS. Containers must have internal padding (p-6 or p-8) to prevent text collision.",
+    "dashboard_grid": "Mode B: The 'Control Room' Grid. grid-cols-1 md:grid-cols-3 lg:grid-cols-4 with gap-6.",
+    "borders_and_radius": "Subtle architectural feel. rounded-md (6px) for cards and buttons. Avoid pill-shaped buttons unless explicitly required.",
+    "card_style": "Flat solid surfaces. No drop shadows by default. Use 1px border border-[#E2E0D8] for definition.",
+    "alignment": "Left-align paragraphs, inputs, and dense content for better readability. Optical alignment over mathematical."
+  },
+  "components_strategy": {
+    "buttons": "Primary: bg-[#1B3B36] text-[#F9F9F6] hover:bg-[#122824]. Accent CTA (Schedule/Start Interview): bg-[#C2785B] text-white hover:bg-[#A9654C]. Explicit hover/focus states required.",
+    "inputs": "Shadcn UI Form, Input, Select. bg-white border-[#E2E0D8] focus:border-[#1B3B36] focus:ring-1 focus:ring-[#1B3B36].",
+    "tables": "Shadcn Table. Left-aligned text. Generous row padding (py-4). Hover state on rows: bg-[#F2F1E8].",
+    "chat_interface": "Minimalist typography-driven design. bg-white container. AI messages: pure text with clear typography hierarchy, no background bubbles, just left-aligned with sender label. User messages: soft grey bg-[#F2F1E8] rounded-md p-4 text-[#1B3B36] right-aligned or indented. Use mono font for metadata (timestamps, typing indicators).",
+    "modals_dialogs": "Crystal Glass or Solid. We use Solid Background (bg-white) with a hard border and soft drop shadow. Backdrop is bg-[#1B3B36]/20 backdrop-blur-sm.",
+    "badges": "Status indicators must use the defined status colors with matching bg and solid text. e.g., Selected: bg-[#E8F3ED] text-[#3B6E52] px-3 py-1 rounded-full text-xs font-semibold uppercase tracking-wide.",
+    "sidebar": "Left collapsible navigation. bg-[#F2F1E8] border-r border-[#E2E0D8]. Active link: bg-white text-[#1B3B36] font-medium shadow-sm. Inactive link: text-[#5C6863] hover:text-[#1B3B36]."
+  },
+  "motion_and_interactions": {
+    "hover_states": "All interactive elements MUST have explicitly set text/bg color on hover. transition-colors duration-200 ease-in-out.",
+    "focus_states": "Accessibility focus: ring-2 ring-offset-2 ring-[#C2785B] for high contrast visibility.",
+    "chat_animations": "Staggered fade-in for chat messages. Typing indicator using subtle pulse animation on 3 mono dots.",
+    "page_transitions": "Subtle fade-in (opacity 0 to 1 over 300ms) for main content area when switching sidebar tabs."
+  },
+  "assets_and_media": {
+    "icons": {
+      "library": "lucide-react",
+      "style": "Stroke width 1.5, matching text color unless signifying status."
+    },
+    "image_urls": [
+      {
+        "category": "logo",
+        "description": "Minimalist luxury hotel 'W' logo on modern building. Use as the brand logo for the Hospitality Group.",
+        "url": "https://images.unsplash.com/photo-1771294367058-1f0a2180923c?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA3MDR8MHwxfHNlYXJjaHwxfHxtaW5pbWFsaXN0JTIwbHV4dXJ5JTIwaG90ZWwlMjBsb2dvfGVufDB8fHx8MTc3NTIyODY3NXww&ixlib=rb-4.1.0&q=85"
+      },
+      {
+        "category": "background",
+        "description": "Detailed layered sandstone natural pattern. Use for the login screen background or as a subtle texture overlay.",
+        "url": "https://images.pexels.com/photos/19371598/pexels-photo-19371598.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+      },
+      {
+        "category": "avatar",
+        "description": "Candidate Avatar - Woman in black top smiling",
+        "url": "https://images.unsplash.com/photo-1697063882499-f7fca7d2d713?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjY2NjV8MHwxfHNlYXJjaHwyfHxwcm9mZXNzaW9uYWwlMjBkaXZlcnNlJTIwaGVhZHNob3QlMjBwb3J0cmFpdHxlbnwwfHx8fDE3NzUyMjg2NTd8MA&ixlib=rb-4.1.0&q=85"
+      },
+      {
+        "category": "avatar",
+        "description": "Candidate Avatar - Diverse group photo (can be used for 'team' or placeholder)",
+        "url": "https://images.pexels.com/photos/30004355/pexels-photo-30004355.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+      },
+      {
+        "category": "avatar",
+        "description": "Candidate Avatar - Woman in gray crew neck",
+        "url": "https://images.unsplash.com/photo-1609371497456-3a55a205d5eb?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjY2NjV8MHwxfHNlYXJjaHwxfHxwcm9mZXNzaW9uYWwlMjBkaXZlcnNlJTIwaGVhZHNob3QlMjBwb3J0cmFpdHxlbnwwfHx8fDE3NzUyMjg2NTd8MA&ixlib=rb-4.1.0&q=85"
+      }
+    ]
+  },
+  "accessibility_and_testing": {
+    "contrast": "Ensure all text against `#F9F9F6` and `#FFFFFF` meets WCAG AA standards. `#1B3B36` and `#5C6863` pass perfectly. Do not use `#8A948F` for critical data.",
+    "test_ids": "All interactive elements MUST include data-testid attribute in kebab-case format reflecting their role (e.g., data-testid='upload-cv-button', data-testid='chat-input-field')."
+  },
+  "instructions_to_main_agent": [
+    "Do NOT use 'Inter' font. Import and use 'Outfit' (headings), 'Manrope' (body), and 'JetBrains Mono' (data labels).",
+    "Build a separate clean layout for the Admin Dashboard (Sidebar + Main Content) and the AI Chat Interview Panel (Fullscreen or large modal focused view).",
+    "Use Shadcn UI components but override the default Tailwind styles to match this design guide's colors, radii (rounded-md), and typography.",
+    "Never use dark grey (#333) for text; always use the specified Deep Forest Green (#1B3B36) or Muted Green-Grey (#5C6863).",
+    "For the AI Chat interface, ensure the layout is clean, typography-driven, with minimal chrome. Generous whitespace between messages.",
+    "Implement the Evaluation Dashboard using a Control Room grid layout (grid-cols-4), utilizing the 'status' colors for Candidate Selection Status.",
+    "Avoid fully transparent overlays over images. Use bg-white/40 to bg-white/70 with backdrop-blur for glass effects over the sandstone background if needed."
+  ]
+}
